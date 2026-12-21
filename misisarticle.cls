@@ -83,25 +83,38 @@
   ]%
   \newfontfamily\cyrillicfonttt{Courier New}%
 }{%
-  % Liberation Serif метрически совместим с Times New Roman и содержит кириллицу.
-  \setmainfont{Liberation Serif}[
+  % Если Times New Roman не установлен (обычный Linux), fontconfig не видит
+  % семейство «TeX Gyre Termes», пока файлы не открыты по имени из бандла Tectonic.
+  \setmainfont{texgyretermes}[
+    Extension=.otf,
+    UprightFont=*-regular,
+    BoldFont=*-bold,
+    ItalicFont=*-italic,
+    BoldItalicFont=*-bolditalic,
     Ligatures=TeX,
-    BoldFont={Liberation Serif Bold},
-    ItalicFont={Liberation Serif Italic},
-    BoldItalicFont={Liberation Serif Bold Italic},
   ]%
-  \newfontfamily\cyrillicfont{Liberation Serif}[
+  \newfontfamily\cyrillicfont{texgyretermes}[
+    Extension=.otf,
+    UprightFont=*-regular,
+    BoldFont=*-bold,
+    ItalicFont=*-italic,
+    BoldItalicFont=*-bolditalic,
     Ligatures=TeX,
-    BoldFont={Liberation Serif Bold},
-    ItalicFont={Liberation Serif Italic},
-    BoldItalicFont={Liberation Serif Bold Italic},
   ]%
-  \newfontfamily\cyrillicfontsf{Liberation Serif}[
-    BoldFont={Liberation Serif Bold},
-    ItalicFont={Liberation Serif Italic},
-    BoldItalicFont={Liberation Serif Bold Italic},
+  \newfontfamily\cyrillicfontsf{texgyretermes}[
+    Extension=.otf,
+    UprightFont=*-regular,
+    BoldFont=*-bold,
+    ItalicFont=*-italic,
+    BoldItalicFont=*-bolditalic,
   ]%
-  \newfontfamily\cyrillicfonttt{Liberation Mono}%
+  \newfontfamily\cyrillicfonttt{texgyrecursor}[
+    Extension=.otf,
+    UprightFont=*-regular,
+    BoldFont=*-bold,
+    ItalicFont=*-italic,
+    BoldItalicFont=*-bolditalic,
+  ]%
 }
 
 \setlength{\parindent}{0.51cm}
